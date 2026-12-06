@@ -1,11 +1,12 @@
 # Как выложить на GitHub / How to publish to GitHub
 
-> Статус: репозиторий **собран и готов**, но **не опубликован**. В этой среде нет `git` и `gh`,
-> и нет исходящего HTTPS, поэтому создать репозиторий и сделать push отсюда невозможно —
-> публикацию выполняет пользователь (любой из двух вариантов ниже, 5 минут).
+> ✅ **Опубликовано / Published:** https://github.com/IvanSemenovVetarion/madagascar-2005-win11-fix
+> — ветка `main`, релиз `v2.0` с прикреплённым архивом
+> https://github.com/IvanSemenovVetarion/madagascar-2005-win11-fix/releases/download/v2.0/madagascar-fix-v2.0.zip
 >
-> Status: the repository is **built and ready** but **not published**. This environment has no
-> `git`/`gh` and no outbound HTTPS, so publishing must be done by you with either variant below.
+> Инструкции ниже оставлены для повторной публикации/форка (или публикации через **GitHub Desktop**:
+> Add local repository → `C:\Users\Vetar\Desktop\DeepSeek\madagascar-fix` → Publish/Push).
+> The instructions below are kept for re-publishing, forking, or publishing through GitHub Desktop.
 
 ---
 
